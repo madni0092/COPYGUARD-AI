@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CopyGuard AI — Assignment Integrity Checker | M. Madni | Roll 06</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="shield">
+        <svg viewBox="0 0 64 64"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#00e5ff"/></linearGradient></defs><path d="M32 3 L56 11 V30 C56 46 46 56 32 61 C18 56 8 46 8 30 V11 Z" fill="rgba(139,92,246,.18)" stroke="url(#sg)" stroke-width="3"/><path d="M21 32 L29 40 L44 23" fill="none" stroke="#00e676" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="scanline"></div>
+      </div>
+      <div><h1>CopyGuard AI</h1><p>Assignment Integrity Checker<br>AI Security Lab</p></div>
+    </div>
+    <div class="uni-badge"><div class="uni-logo" role="img" aria-label="University of Layyah logo"></div><div><b>University of Layyah</b><span>Department of Computer and Engineering</span></div></div>
+    <div class="credit"><div class="dev-row"><div class="dev-photo dev-sm" role="img" aria-label="Developer M. Madni photo"></div><div><span class="dev-label">Developer</span><br><b>M. Madni</b> | <b>Roll 06</b><br>Data Structures &amp;<br>Algorithms Project</div></div><div style="margin-top:9px"><span class="uni-line">University of Layyah</span><br>Department of Computer and Engineering</div></div>
+    <nav class="nav" id="nav"></nav>
+  </aside>
+  <main class="main">
+    <div class="commandbar">
+      <div><h2 id="modTitle">Dashboard</h2><p id="modSub">CopyGuard AI by M. Madni | Roll 06</p></div>
+      <div class="searchbox">
+        <input id="globalSearch" placeholder="Search student / roll / title..." oninput="globalSearchGo(this.value)">
+        <button class="btn" onclick="openAdd()">+ New Submission</button>
+      </div>
+    </div>
+    <section class="hero" id="hero">
+      <div class="hero-uni"><div class="uni-logo" role="img" aria-label="University of Layyah logo"></div><div class="dev-photo dev-hero" role="img" aria-label="Developer M. Madni photo"></div><div><b>University of Layyah</b><span>Department of Computer and Engineering</span><em>Developer: M. Madni | Roll 06</em><em>Student: M. Madni | Roll 06</em></div></div>
+      <h2>Catching copied work is no longer hard — the fingerprint reveals the truth of every assignment.</h2>
+      <p>CopyGuard AI breaks every submission into word shingles, builds a hash fingerprint for each shingle, then uses Jaccard similarity to show whether the work is original, suspicious, or directly copied. Below, all the Data Structures — Hashing, Heap, BST, AVL, Graph, Sorting, and Searching — work on one live dataset.</p>
+      <span class="sig">🛡️ M. Madni | Roll 06 | University of Layyah | Department of Computer and Engineering</span>
+    </section>
+    <div id="app"></div>
+    <div class="footer"><div class="uni-logo" role="img" aria-label="University of Layyah logo"></div>🛡️ <b>CopyGuard AI — Assignment Integrity Checker</b><br>Designed &amp; Developed by <b>M. Madni</b> | <b>Roll 06</b> | Data Structures &amp; Algorithms Project<br><span class="uni-line">University of Layyah</span> | Department of Computer and Engineering<br>Hashing • Shingling • Jaccard Similarity • Heap • BST • AVL • Graph — everything in a single file, fully offline.</div>
+  </main>
+</div>
+<div class="modalWrap" id="modalWrap">
+  <div class="modal">
+    <h3 id="modalTitle">New Submission — M. Madni | Roll 06</h3>
+    <input type="hidden" id="fId">
+    <div class="frow">
+      <div><label>Student Name *</label><input id="fName" placeholder="e.g. Ali Raza"></div>
+      <div><label>Roll Number *</label><input id="fRoll" placeholder="e.g. 21"></div>
+    </div>
+    <div class="frow">
+      <div><label>Subject *</label><select id="fSubject"><option>Data Structures</option><option>OOP</option><option>DBMS</option><option>Artificial Intelligence</option><option>Operating Systems</option></select></div>
+      <div><label>Submitted Date</label><input id="fDate" type="date"></div>
+    </div>
+    <div class="full"><label>Assignment Title *</label><input id="fTitle" placeholder="e.g. Stack and Queue Implementation"></div>
+    <div class="full"><label>Assignment Text * (at least 12 words — the fingerprint is built from this)</label><textarea id="fText" placeholder="Paste the assignment text here..."></textarea></div>
+    <div class="toolbar" style="margin:0">
+      <button class="btn" onclick="saveSubmission()">Save &amp; Analyze</button>
+      <button class="btn ghost" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/data.js"></script>
+<script src="js/similarity.js"></script>
+<script src="js/visualizers.js"></script>
+<script src="js/algorithms.js"></script>
+<script src="js/structures.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
